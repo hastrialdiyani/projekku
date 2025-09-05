@@ -1,0 +1,14 @@
+ .banner {
+    background: url(blob:https://web.whatsapp.com/966d52cf-0301-49fe-bbdb-9944fff91bf4);
+    background-size: cover;
+    margin-top: 20%;
+    margin-bottom: 20%;
+    color: #c6bb6e
+ }
+ .container {
+   display: flex;
+   flex-direction: column;
+   justify-content: flex-start; 
+ }
+ 
+ 
